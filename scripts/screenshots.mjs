@@ -1,0 +1,20 @@
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+const PORT=8097;
+const srv=spawn(process.execPath,['/workspace/scripts/server.mjs'],{env:{...process.env,PORT:String(PORT)},stdio:'ignore'});
+await new Promise(r=>setTimeout(r,500));
+const b=await chromium.launch();
+const errs=[]; 
+const p=await b.newPage({viewport:{width:1500,height:900}});
+p.on('pageerror',e=>errs.push(e.message));
+await p.goto(`http://localhost:${PORT}/`,{waitUntil:'networkidle'});
+await p.waitForFunction(()=>window.__locator);
+// 保持默认缩放，能看到焦点块 + 压缩远块
+await new Promise(r=>setTimeout(r,300));
+await p.screenshot({path:'/workspace/report/ui.png'});
+await p.evaluate(()=>{const s=document.getElementById('sliceValue');s.value='12';s.dispatchEvent(new Event('input'));});
+await p.evaluate(()=>window.__locator.view.zoomBy(1.5));
+await new Promise(r=>setTimeout(r,300));
+await p.screenshot({path:'/workspace/report/ui-closeup.png'});
+console.log('errors:',errs);
+await b.close(); srv.kill();

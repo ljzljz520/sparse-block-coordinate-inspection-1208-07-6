@@ -1,0 +1,28 @@
+{
+  "name": "sparse-block-locator",
+  "version": "1.0.0",
+  "description": "面向离散试块的三维定位台：原生稀疏坐标查询与局部整数格逐块查找互相对照",
+  "type": "module",
+  "main": "src/scene.js",
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "test": "node --test 'test/*.test.mjs'",
+    "bench": "taskset -c 0 node bench/single-core.mjs && node bench/pair-verify.mjs",
+    "ui": "LD_LIBRARY_PATH=${PW_LIBS:-/tmp/pwlibs2/usr/lib/aarch64-linux-gnu:/tmp/pwlibs2/lib/aarch64-linux-gnu} node scripts/ui-smoke.mjs",
+    "shots": "LD_LIBRARY_PATH=${PW_LIBS:-/tmp/pwlibs2/usr/lib/aarch64-linux-gnu:/tmp/pwlibs2/lib/aarch64-linux-gnu} node scripts/screenshots.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljzljz520/sparse-block-coordinate-inspection-1208-07-6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ljzljz520/sparse-block-coordinate-inspection-1208-07-6/issues"
+  },
+  "homepage": "https://github.com/ljzljz520/sparse-block-coordinate-inspection-1208-07-6#readme",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

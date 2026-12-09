@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>离散试块三维定位台</title>
+<style>
+:root{--bg:#0f1216;--panel:#171c22;--line:#2a313b;--ink:#d7dde5;--dim:#8794a3;--hi:#63d2ff;--ok:#5ad48a;--warn:#ffb454;--bad:#ff6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.5 "Noto Sans CJK SC","Noto Sans CJK JP",ui-monospace,Menlo,monospace}
+header{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+h1{font-size:14px;margin:0;color:var(--hi)}
+.wrap{display:grid;grid-template-columns:300px 1fr 360px;height:calc(100vh - 49px)}
+.col{padding:12px;overflow:auto}
+.col+.col{border-left:1px solid var(--line)}
+label{display:block;color:var(--dim);font-size:11px;margin:8px 0 3px}
+input,select,button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 7px;font:inherit}
+input[type=number]{width:100%}
+input[type=range]{width:100%;padding:0}
+button{cursor:pointer}button:hover{border-color:var(--hi)}button.on{border-color:var(--hi);color:var(--hi)}
+.row{display:flex;gap:6px}.row>*{flex:1;min-width:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px}
+.k{color:var(--dim)}.v{color:var(--ink)}.ok{color:var(--ok)}.bad{color:var(--warn)}.bad2{color:var(--bad)}
+.mono{font-variant-numeric:tabular-nums}
+#stage{padding:0;position:relative}
+canvas{display:block;width:100%;height:100%;background:#0b0e12;border-radius:8px}
+#hud{position:absolute;left:10px;top:10px;background:rgba(15,18,22,.82);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:11px;color:var(--dim);pointer-events:none;max-width:70%}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:3px 4px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:400}
+.pill{display:inline-block;padding:1px 6px;border-radius:999px;font-size:10px;border:1px solid var(--line)}
+.pill.ok{border-color:var(--ok);color:var(--ok)}.pill.bad{border-color:var(--warn);color:var(--warn)}.pill.bad2{border-color:var(--bad);color:var(--bad)}
+#status{color:var(--dim)}#status.ok{color:var(--ok)}#status.bad{color:var(--bad)}
+.hint{color:var(--dim);font-size:11px}
+</style>
+</head>
+<body>
+<header>
+<h1>离散试块三维定位台</h1>
+<span id="status" class="mono">就绪</span>
+<span style="margin-left:auto" class="k">两块 32&sup3; &middot; 各埋四点 &middot; 相隔十万格 &middot; 原生世界坐标 &#215; 局部整数格 双实现对照</span>
+</header>
+<div class="wrap">
+<div class="col">
+<div class="card">
+<label for="blockIndex">按编号跳转</label>
+<input type="number" id="blockIndex" min="0" max="1" step="1" value="0" />
+<div class="row" style="margin-top:6px">
+<button id="prev">上一块</button><button id="next">下一块</button><button id="toFar">跳到远端</button>
+</div>
+<div class="hint" id="jumpInfo">&mdash;</div>
+</div>
+<div class="card">
+<label>切面缩放（沿轴）</label>
+<div class="row">
+<select id="axis"><option value="0">X</option><option value="1">Y</option><option value="2">Z</option></select>
+<select id="plane"><option value="0">近端块</option><option value="1">远端块</option></select>
+</div>
+<label for="sliceValue">局部格平面值 <span id="sliceValueOut" class="v">0</span></label>
+<input type="range" id="sliceValue" min="0" max="31" step="1" value="3" />
+<div class="row">
+<button id="zoomIn">放大 +</button><button id="zoomOut">缩小 &minus;</button><button id="zoomFit">适配</button>
+</div>
+</div>
+<div class="card">
+<label>整块平移归位（整数格）</label>
+<div class="row"><input type="number" id="dx" value="0" /><input type="number" id="dy" value="0" /><input type="number" id="dz" value="0" /></div>
+<div class="row" style="margin-top:6px">
+<button id="applyMove">平移</button><button id="resetMove">归位</button>
+</div>
+<div class="row" style="margin-top:6px">
+<button id="moveTen">&times;10 拉开</button><button id="moveBack">拉回</button>
+</div>
+<div class="hint" id="moveInfo">&mdash;</div>
+</div>
+</div>
+<div class="col" id="stage">
+<div id="hud" class="mono">拖动旋转 路 滚轮缩放 路 点击埋点读取距离</div>
+</div>
+<div class="col">
+<div class="card">
+<label>跳转结果 / 块签名</label>
+<div id="sig"></div>
+</div>
+<div class="card">
+<label>切面 &mdash; 双实现对照</label>
+<div id="sliceReport"></div>
+</div>
+<div class="card">
+<label>埋点间距 &amp; 归属格</label>
+<div id="markerReport"></div>
+<table><thead><tr><th>点</th><th>局部格</th><th>距原点</th></tr></thead><tbody id="distBody"></tbody></table>
+</div>
+<div class="card">
+<label>坐标查询 &mdash; 归属格核对</label>
+<div id="locateReport"></div>
+</div>
+</div>
+</div>
+<script type="module">
+import { Scene } from '/src/scene.js';
+import { MARKERS_LOCAL, MARKER_NAMES, SIDE } from '/src/specimen.js';
+import { unpack, dist3 } from '/src/coords.js';
+import { createView } from '/src/view.js';
+import { initControls } from '/src/app.js';
+const scene = new Scene(100000);
+const view = createView(document.getElementById('stage'), scene);
+initControls(scene, view);
+window.__locator = { scene, view };
+</script>
+</body>
+</html>
