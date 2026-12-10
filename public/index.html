@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>离散试块三维定位台</title>
+<title>三维定位台 · 展柜摆放验收</title>
 <style>
 :root{--bg:#0f1216;--panel:#171c22;--line:#2a313b;--ink:#d7dde5;--dim:#8794a3;--hi:#63d2ff;--ok:#5ad48a;--warn:#ffb454;--bad:#ff6b6b}
 *{box-sizing:border-box}
@@ -32,14 +32,76 @@ th{color:var(--dim);font-weight:400}
 .pill.ok{border-color:var(--ok);color:var(--ok)}.pill.bad{border-color:var(--warn);color:var(--warn)}.pill.bad2{border-color:var(--bad);color:var(--bad)}
 #status{color:var(--dim)}#status.ok{color:var(--ok)}#status.bad{color:var(--bad)}
 .hint{color:var(--dim);font-size:11px}
+.tabs{display:flex;gap:6px;margin-left:6px}
+.tab-btn{padding:5px 14px;font-size:13px}
+#viewLocator{display:none}#viewLocator.active{display:block}
+#viewCabinet{display:none;height:calc(100vh - 49px);padding:10px 14px;gap:10px;grid-template-rows:auto minmax(0,1fr)}
+#viewCabinet.active{display:grid}
+.cab-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 10px}
+.cab-toolbar #cabStatus{margin-left:auto;font-size:11px;color:var(--dim)}
+.cab-main{display:grid;grid-template-columns:minmax(0,1fr) 580px;gap:10px;min-height:0}
+.cab-stage-col{display:flex;flex-direction:column;min-height:0;gap:10px}
+#cabStage{position:relative;flex:1;min-height:460px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0b0e12}
+.cab-canvas{position:absolute;inset:0;display:block}
+#cabHud{position:absolute;left:10px;top:10px;background:rgba(15,18,22,.82);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:11px;color:var(--dim);pointer-events:none;max-width:82%;z-index:2}
+#cabLegend{position:absolute;left:10px;bottom:10px;background:rgba(15,18,22,.82);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:10.5px;color:var(--dim);pointer-events:none;z-index:2;display:flex;gap:12px;flex-wrap:wrap}
+#cabLegend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.cab-side{overflow:auto;min-height:0;padding-right:2px;display:flex;flex-direction:column;gap:10px}
+.cab-side > .card{flex:none}
+.cab-filters{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.cab-filters select{flex:0 0 auto}
+.cab-filters input{flex:1;min-width:120px}
+#cabCount{color:var(--dim);font-size:11px;white-space:nowrap}
+.cab-table-card{padding:0;overflow:hidden}
+.cab-table-wrap{max-height:380px;overflow:auto}
+#cabTable{font-size:11px}
+#cabTable th{position:sticky;top:0;background:var(--panel);z-index:1;white-space:nowrap}
+#cabTable td{vertical-align:top}
+#cabTable tr{cursor:pointer}
+#cabTable tr.row-selected{background:rgba(99,210,255,.10)}
+.small{font-size:11px}.mono{font-variant-numeric:tabular-nums}
+.gap{color:var(--dim);font-size:10px}
+.contacts{max-width:170px;word-break:break-all}
+.actions-cell{white-space:nowrap;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.mini-btn{padding:2px 7px;font-size:11px;border-radius:5px}
+.mini-btn.primary{border-color:var(--ok);color:var(--ok)}
+.mini-btn.warn{border-color:var(--warn);color:var(--warn)}
+.linkbtn{background:none;border:none;color:var(--hi);padding:0;font:inherit;cursor:pointer;text-decoration:underline}
+.signed-badge{color:var(--ok);font-size:10.5px;border:1px solid var(--ok);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.rejected-badge{color:var(--warn);font-size:10.5px;border:1px solid var(--warn);border-radius:999px;padding:1px 7px;white-space:nowrap}
+#cabDetail{font-size:12px}
+.detail-head{margin-bottom:6px;display:flex;flex-direction:column;gap:2px}
+.detail-verdict{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+.detail-actions{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
+.sub-title{color:var(--hi);font-size:11px;margin:10px 0 4px;border-top:1px dashed var(--line);padding-top:6px}
+.detail-table{width:100%;border-collapse:collapse;font-size:11px;margin:4px 0}
+.detail-table th,.detail-table td{padding:2px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.svgs{display:flex;gap:6px;flex-wrap:wrap}
+.svg-fig{margin:0;flex:1;min-width:150px;background:#0b0e12;border:1px solid var(--line);border-radius:6px;padding:4px}
+.svg-fig figcaption{font-size:10px;color:var(--dim);margin-bottom:2px}
+.load-row{display:grid;grid-template-columns:110px 1fr auto;gap:6px;align-items:center;margin:3px 0}
+.load-track{height:8px;background:#0b0e12;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.load-fill{display:block;height:100%;background:linear-gradient(90deg,#2f9e63,#5ad48a)}
+.sig-block{margin-top:10px;border:1px solid var(--ok);border-radius:8px;padding:8px;background:rgba(90,212,138,.06);display:flex;flex-direction:column;gap:3px}
+.sig-block.reject{border-color:var(--warn);background:rgba(255,180,84,.06)}
+.seal{word-break:break-all;color:var(--ok);font-size:10.5px}
+.drill-out{max-height:300px;overflow:auto;font-size:11.5px}
+.drill-title{color:var(--hi);font-weight:bold;margin-bottom:6px}
+.drill-out p{margin:6px 0}
+@media (max-width:1280px){.cab-main{grid-template-columns:minmax(0,1fr) 480px}}
 </style>
 </head>
 <body>
 <header>
-<h1>离散试块三维定位台</h1>
+<h1>三维定位台</h1>
+<div class="tabs" role="tablist">
+  <button id="tabLocator" class="tab-btn on" role="tab" aria-selected="true">离散试块定位</button>
+  <button id="tabCabinet" class="tab-btn" role="tab" aria-selected="false">展柜摆放验收</button>
+</div>
 <span id="status" class="mono">就绪</span>
 <span style="margin-left:auto" class="k">两块 32&sup3; &middot; 各埋四点 &middot; 相隔十万格 &middot; 原生世界坐标 &#215; 局部整数格 双实现对照</span>
 </header>
+<div id="viewLocator" class="active">
 <div class="wrap">
 <div class="col">
 <div class="card">
@@ -95,18 +157,71 @@ th{color:var(--dim);font-weight:400}
 <label>坐标查询 &mdash; 归属格核对</label>
 <div id="locateReport"></div>
 </div>
+</div><!-- /.col -->
+</div><!-- /.wrap -->
+</div><!-- /#viewLocator -->
+
+<div id="viewCabinet" role="tabpanel" aria-label="展柜摆放验收">
+<div class="card cab-toolbar">
+  <button id="cabRunAll" class="mini-btn primary" style="padding:6px 12px">一键冷算并逐件签核 36 件</button>
+  <button id="cabFit" class="mini-btn" style="padding:6px 12px">全柜总览</button>
+  <button id="cabDrillDup" class="mini-btn" style="padding:6px 12px">演练①同款远隔对验</button>
+  <button id="cabDrillMove" class="mini-btn" style="padding:6px 12px">演练②横向平移 1km</button>
+  <button id="cabDrillPack" class="mini-btn" style="padding:6px 12px">演练③装箱载荷转移冷算</button>
+  <span id="cabStatus" class="mono">初始化中…</span>
 </div>
+<div class="cab-main">
+  <div class="cab-stage-col">
+    <div id="cabStage">
+      <div id="cabHud" class="mono">拖动旋转 · 滚轮缩放</div>
+      <div id="cabLegend">
+        <span><i style="background:#5ad48a"></i>真实接触吃上力</span>
+        <span><i style="background:#63d2ff"></i>焦点层板/托点</span>
+        <span><i style="background:#ffb454"></i>同投影悬空活动托点</span>
+        <span><i style="background:#ffd166"></i>藏品底足</span>
+        <span><i style="background:#ff6b6b"></i>未着托/悬空足点</span>
+      </div>
+    </div>
+  </div>
+  <div class="cab-side">
+    <div class="card cab-filters">
+      <select id="cabFilter">
+        <option value="all">全部 36 件</option>
+        <option value="stable">三点稳托 12</option>
+        <option value="two">只有两点着托 12</option>
+        <option value="suspended">隔层悬空 12</option>
+        <option value="signed">已签支撑签</option>
+        <option value="rejected">已驳回退回</option>
+      </select>
+      <input id="cabSearch" type="search" placeholder="搜底样号 / 藏品号 / 品名 / 托位" />
+      <span id="cabCount"></span>
+    </div>
+    <div class="card cab-table-card">
+      <table id="cabTable">
+        <thead><tr>
+          <th>底样/层板</th><th>藏品</th><th>场景</th><th>实际接触托位</th><th>判定</th><th>签核/跳转</th>
+        </tr></thead>
+        <tbody id="cabTableBody"></tbody>
+      </table>
+    </div>
+    <div id="cabDrillOut" class="card drill-out" hidden><div id="cabDrillBody"></div></div>
+    <div class="card" id="cabDetail"></div>
+  </div>
 </div>
+</div><!-- /#viewCabinet -->
+
 <script type="module">
 import { Scene } from '/src/scene.js';
 import { MARKERS_LOCAL, MARKER_NAMES, SIDE } from '/src/specimen.js';
 import { unpack, dist3 } from '/src/coords.js';
 import { createView } from '/src/view.js';
 import { initControls } from '/src/app.js';
+import { initCabinetApp } from '/src/cabinet-app.js';
 const scene = new Scene(100000);
 const view = createView(document.getElementById('stage'), scene);
 initControls(scene, view);
 window.__locator = { scene, view };
+initCabinetApp();
 </script>
 </body>
 </html>

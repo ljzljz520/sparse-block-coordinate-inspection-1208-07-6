@@ -1,7 +1,10 @@
-# 离散试块三维定位台
+# 三维定位台 · 展柜摆放验收
 
 面向离散试块的三维定位台。两块边长为 32 格的试样各埋四点，在空间中相距十万格；
 可**按编号跳转**、**缩放切面**、**读取埋点间距**，并整块**平移归位**。
+
+同仓另有一套**展柜摆放验收**子系统（页面顶部“展柜摆放验收”页签）：布展员把藏品摆到候选层板上，
+用原生三维接触查询直观核查哪些托点真正吃上力，逐件签核；对有疑问的件一键跳回它所在的正确层板。
 
 核心约束：原生稀疏坐标查询与局部整数格逐块查找两套独立实现，逐次对照一致；
 额外驻留不随空距增长，单核 4000 块随机切换时正确切面 P95 低于 55 毫秒。
@@ -9,10 +12,19 @@
 ## 运行
 
 ```bash
-npm start          # http://localhost:8080  交互定位台
-npm test           # 单元测试（node:test）
-npm run bench      # 单核基准 + 两块万次查询验收
+npm start               # http://localhost:8080  定位台 + 展柜验收（顶部页签切换）
+npm test                # 单元测试（node:test，含 test/cabinet.test.mjs 15 项）
+npm run bench           # 单核基准 + 两块万次查询 + 展柜万托位/800 试摆性能硬线
+npm run bench:cabinet   # 仅展柜性能对照（原生网格 vs 逐托点穷查，含 1.2s 全签核硬线）
+npm run accept:check    # 展柜验收独立核验器：36 底样/oracle/1km 对照/身份不变量/缓存红线/性能
+npm run form            # 生成 report/展柜摆放核准表.md|.csv|.json、data/cabinet-base-samples.json、封存档案
+npm run ui              # Playwright 驱动原定位台 UI 冒烟（截图 report/ui.png）
+npm run ui:cabinet      # Playwright 驱动展柜验收 UI 17 项交互冒烟（截图 report/cabinet-*.png）
 ```
+
+浏览器冒烟需要 Playwright 浏览器与系统库；本机无 root 时可把 Debian bookworm arm64 运行库
+解包到 `/tmp/pwlibs2`（`npm run ui*` 已默认把 `/tmp/pwlibs2/usr/lib/aarch64-linux-gnu` 加入
+`LD_LIBRARY_PATH`），并安装文泉驿微米黑以正常渲染中文截图。
 
 ## 结构
 
@@ -43,3 +55,73 @@ npm run bench      # 单核基准 + 两块万次查询验收
 | 4000 块 / 拉开十倍 | ~1.2ms | ~19MiB |
 
 万次查询（两块十万/百万格、4000 块）归属格与埋点距离双实现全部一致。
+
+---
+
+## 展柜摆放验收子系统（`src/display/`）
+
+把三维定位台的“双实现逐点对照”方法搬到博物馆展柜验收：展柜 → 四层板 → 规则托点网格 + 托架 A；
+藏品型号带三只（或两只）底足与重心；每件实摆底样在柜内毫米坐标中落位。
+
+### 数据配齐（36 件实摆底样，各 12）
+
+| 场景 | 编号段 | 构造要点 | oracle 判定 |
+|---|---|---|---|
+| 三点稳托 | `BASE-3P-01..12` | 三底足精确落在三个网格托点，重心在接触三角形内 | `stable-three` → 核准签发支撑签 |
+| 只有两点着托 | `BASE-2P-01..12` | 前两足精确落托，第三足为不规则底足、距最近托点 >40mm | `two-point` → 不予核准·退回 |
+| 隔层悬空 | `BASE-SP-01..12` | 层间高差/高 offset（`height-gap` 8 件）、同投影诱饵（`projection-trap` 2 件）、空柜 bay（`empty-bay` 2 件） | `suspended` → 不予核准 |
+
+其中 `BASE-3P-01/02` 是**同款 MV-01 青花缠枝莲纹瓶**一对，分置第 1 层板两端，
+底足间距 5400mm（中间大片空柜）；`BASE-2P-03` 与 `BASE-SP-09/10` 用到托架 A 上的
+**悬空可活动托点 `S-BRK-A-FLOAT`**：其 XY 投影与真承重点 `S-BRK-A-LOAD` 完全相同、高程错开 60mm。
+
+### 判定与对照协议
+
+- 上架判定只走**原生接触查询** `nativeContactQuery`：均匀空间哈希（16mm 格，邻域扫描），
+  三维欧氏间隙 + 水平/竖直分量，容差 3mm。
+- 另有独立的**逐托点穷查基准** `exhaustiveContactBaseline`（足×托点全扫描），
+  36 件底样与 800 件万托位压力试摆全部逐点比对接触编号与间隙，最大偏差 0。
+- `crossCheckOriginShift` 把展柜原点远移 1km（`[1000000,0,0]`mm），
+  用“本地原生查询”对“世界坐标穷查”核对 36 件，编号与间隙全一致。
+- 2D 投影捷径 `projectionOnly2D` 与 `ProjectionImageCache`（只存俯视 XY）被刻意保留为**陷阱对照**：
+  它们会把同投影的悬空托点一起检出；签核链路（`AcceptanceBoard`）在结构与行为上都不读缓存，
+  装箱载荷转移演练实测冷签期间缓存读取 `coldCacheReads=0`，托架接触只签发真点 `S-BRK-A-LOAD`。
+
+### 身份不变量与封存
+
+- 藏品身份 `artifactId` 由底样数据稳定赋予，从不从坐标派生；支撑签 `SIG-${artifactId}`、
+  签号 `ZQ-C-DEMO-0001..0012` 逐件独立。同款远隔两件得到两张不同签；横向挪动展柜只改
+  `cabinet.origin`，局部坐标下接触编号/间隙/三视/验重/`SEAL-` 封存印全部不变
+  （`duplicateIdentityDrill`、`AcceptanceBoard.moveCabinet().reverify()`）。
+- 每件签件固化：实际接触托位与逐足间隙、稳托几何（面积/重心是否在三角形内）、
+  按面积坐标的载荷反力分配（之和=申报重量）、实摆验重（申报/称重偏差 ≤0.5kg）、
+  俯视 XY / 正视 XZ / 侧视 YZ 三视定位、canonical JSON + cyrb53 的同构封存印
+  （Node 与浏览器算出的 `SEAL` 一致）。
+
+### 交付物
+
+- `report/展柜摆放核准表.md` / `.csv`（带 BOM）/ `.json`：36 行一件一行，
+  列明实际接触托位（`托位[足点] g=间隙mm`）、接触数、判定结果、签核状态、签号与封存印；
+  Markdown 另含逐件判定说明。
+- `data/cabinet-base-samples.json`：36 件实摆底样原始数据（柜/层板/足点/期望 oracle/验重）。
+- `report/acceptance-seal-archive.json`：12 张支撑签全量封存内容 + 挪柜 1km 前后逐项复核 +
+  三项专项演练留痕。
+- 浏览器 UI（`public/index.html` 第二页签 + `src/cabinet-app.js` + `src/display/cabinet-view.js`）：
+  三维斜投影画四层板与 622 个托点，绿色=真实受力接触、青色=焦点层板、琥珀空心=同投影悬空诱饵、
+  红/黄=未着托足点；表格每行“跳转层板”把镜头直接送到该件正确层板并高亮接触；
+  支持筛选/搜索、逐件签发或驳回、详情卡（接触表/归因/验重/载荷条/三视 SVG/封存签）与三个演练按钮。
+
+### 性能硬线（本机单线程实测，Node v22，aarch64 共享机）
+
+`node bench/cabinet-perf.mjs`（10000 托位 `buildStressCabinet`、800 件试摆 `buildStressCases`，
+种子固定；其中 480 稳托 / 160 两点 / 160 悬空，480 签发、320 驳回）：
+
+| 指标 | 实测区间 | 硬线 |
+|---|---|---|
+| 逐托点穷查参照 | 约 410–500 ms | — |
+| 原生索引构建+查询内核 | 约 16–25 ms（比例 0.03–0.06） | ≤ 参照 1/4 |
+| 800 件判定+封存+签核全链路 | 约 140–260 ms | < 1200 ms（四核口径） |
+| 原生 vs 穷查不一致 / 最大间隙差 | 0 / 0 | 0 |
+
+`npm run accept:check` 汇总 11 项核验（含落盘交付物一致性），全部通过退出码 0；
+`node --test` 全仓 24 项测试通过；`npm run ui:cabinet` 真实 Chromium 17/17 交互检查通过。

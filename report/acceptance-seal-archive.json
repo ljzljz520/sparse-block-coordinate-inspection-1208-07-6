@@ -1,0 +1,3258 @@
+{
+  "title": "展柜摆放验收·封存三视定位与实摆验重档案",
+  "generatedAt": "2026-12-10T04:24:35.584Z",
+  "meta": {
+    "generatedAt": "2026-12-10T04:24:35.584Z",
+    "cabinetId": "C-DEMO",
+    "cabinetName": "主展柜 A（四层板 + 托架 A）",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "contactEngine": "cold-native-contact + uniform-spatial-grid; exhaustive-per-support baseline cross-checked",
+    "contactToleranceMm": 3
+  },
+  "sealScheme": "canonical-JSON payload -> cyrb53-64 -> SEAL-<16hex>；Node 与浏览器同构",
+  "signatures": [
+    {
+      "signatureId": "SIG-ART-3P-01",
+      "sigNo": "ZQ-C-DEMO-0001",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L1",
+      "caseId": "BASE-3P-01",
+      "artifactId": "ART-3P-01",
+      "modelId": "MV-01",
+      "name": "青花缠枝莲纹瓶",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L1-01-1",
+        "S-L1-03-1",
+        "S-L1-02-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L1-01-1",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L1-03-1",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L1-02-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L1-01-1",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        },
+        {
+          "supportId": "S-L1-03-1",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        },
+        {
+          "supportId": "S-L1-02-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 18.6,
+        "measuredKg": 18.6,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 400
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 800,
+              "v": 400
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 800
+            },
+            {
+              "id": "S-L1-01-1",
+              "kind": "support",
+              "u": 400,
+              "v": 400
+            },
+            {
+              "id": "S-L1-03-1",
+              "kind": "support",
+              "u": 800,
+              "v": 400
+            },
+            {
+              "id": "S-L1-02-3",
+              "kind": "support",
+              "u": 600,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 800,
+              "v": 300
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 300
+            },
+            {
+              "id": "S-L1-01-1",
+              "kind": "support",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "S-L1-03-1",
+              "kind": "support",
+              "u": 800,
+              "v": 300
+            },
+            {
+              "id": "S-L1-02-3",
+              "kind": "support",
+              "u": 600,
+              "v": 300
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 300
+            },
+            {
+              "id": "S-L1-01-1",
+              "kind": "support",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "S-L1-03-1",
+              "kind": "support",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "S-L1-02-3",
+              "kind": "support",
+              "u": 800,
+              "v": 300
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-ccfd266587d0f1ff",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-02",
+      "sigNo": "ZQ-C-DEMO-0002",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L1",
+      "caseId": "BASE-3P-02",
+      "artifactId": "ART-3P-02",
+      "modelId": "MV-01",
+      "name": "青花缠枝莲纹瓶",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L1-28-1",
+        "S-L1-30-1",
+        "S-L1-29-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L1-28-1",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L1-30-1",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L1-29-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L1-28-1",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        },
+        {
+          "supportId": "S-L1-30-1",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        },
+        {
+          "supportId": "S-L1-29-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 6.2
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 18.6,
+        "measuredKg": 18.6,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 5800,
+              "v": 400
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 6200,
+              "v": 400
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 6000,
+              "v": 800
+            },
+            {
+              "id": "S-L1-28-1",
+              "kind": "support",
+              "u": 5800,
+              "v": 400
+            },
+            {
+              "id": "S-L1-30-1",
+              "kind": "support",
+              "u": 6200,
+              "v": 400
+            },
+            {
+              "id": "S-L1-29-3",
+              "kind": "support",
+              "u": 6000,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 5800,
+              "v": 300
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 6200,
+              "v": 300
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 6000,
+              "v": 300
+            },
+            {
+              "id": "S-L1-28-1",
+              "kind": "support",
+              "u": 5800,
+              "v": 300
+            },
+            {
+              "id": "S-L1-30-1",
+              "kind": "support",
+              "u": 6200,
+              "v": 300
+            },
+            {
+              "id": "S-L1-29-3",
+              "kind": "support",
+              "u": 6000,
+              "v": 300
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 300
+            },
+            {
+              "id": "S-L1-28-1",
+              "kind": "support",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "S-L1-30-1",
+              "kind": "support",
+              "u": 400,
+              "v": 300
+            },
+            {
+              "id": "S-L1-29-3",
+              "kind": "support",
+              "u": 800,
+              "v": 300
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-17124c776d3275d5",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-03",
+      "sigNo": "ZQ-C-DEMO-0003",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L2",
+      "caseId": "BASE-3P-03",
+      "artifactId": "ART-3P-03",
+      "modelId": "MV-02",
+      "name": "铜鎏金三足鼎",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L2-02-0",
+        "S-L2-05-0",
+        "S-L2-04-2"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L2-02-0",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-05-0",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-04-2",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L2-02-0",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        },
+        {
+          "supportId": "S-L2-05-0",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        },
+        {
+          "supportId": "S-L2-04-2",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 24.2,
+        "measuredKg": 24.2,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 600,
+              "v": 200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1200,
+              "v": 200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 1000,
+              "v": 600
+            },
+            {
+              "id": "S-L2-02-0",
+              "kind": "support",
+              "u": 600,
+              "v": 200
+            },
+            {
+              "id": "S-L2-05-0",
+              "kind": "support",
+              "u": 1200,
+              "v": 200
+            },
+            {
+              "id": "S-L2-04-2",
+              "kind": "support",
+              "u": 1000,
+              "v": 600
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1200,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 1000,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-02-0",
+              "kind": "support",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-05-0",
+              "kind": "support",
+              "u": 1200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-04-2",
+              "kind": "support",
+              "u": 1000,
+              "v": 1200
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-02-0",
+              "kind": "support",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-05-0",
+              "kind": "support",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-04-2",
+              "kind": "support",
+              "u": 600,
+              "v": 1200
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-d26ddb7b5875358f",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-04",
+      "sigNo": "ZQ-C-DEMO-0004",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L2",
+      "caseId": "BASE-3P-04",
+      "artifactId": "ART-3P-04",
+      "modelId": "MV-03",
+      "name": "粉彩人物瓷板（三足座）",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L2-10-0",
+        "S-L2-12-0",
+        "S-L2-10-2"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L2-10-0",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-12-0",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-10-2",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L2-10-0",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 5.267
+        },
+        {
+          "supportId": "S-L2-12-0",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 5.267
+        },
+        {
+          "supportId": "S-L2-10-2",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 5.267
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 15.8,
+        "measuredKg": 15.8,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 2200,
+              "v": 200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 2600,
+              "v": 200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2200,
+              "v": 600
+            },
+            {
+              "id": "S-L2-10-0",
+              "kind": "support",
+              "u": 2200,
+              "v": 200
+            },
+            {
+              "id": "S-L2-12-0",
+              "kind": "support",
+              "u": 2600,
+              "v": 200
+            },
+            {
+              "id": "S-L2-10-2",
+              "kind": "support",
+              "u": 2200,
+              "v": 600
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 2200,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 2600,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-10-0",
+              "kind": "support",
+              "u": 2200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-12-0",
+              "kind": "support",
+              "u": 2600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-10-2",
+              "kind": "support",
+              "u": 2200,
+              "v": 1200
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-10-0",
+              "kind": "support",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-12-0",
+              "kind": "support",
+              "u": 200,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-10-2",
+              "kind": "support",
+              "u": 600,
+              "v": 1200
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-0aae7ed40ab2ef32",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-05",
+      "sigNo": "ZQ-C-DEMO-0005",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L2",
+      "caseId": "BASE-3P-05",
+      "artifactId": "ART-3P-05",
+      "modelId": "MV-04",
+      "name": "青玉琮（带三足座）",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L2-18-2",
+        "S-L2-19-2",
+        "S-L2-18-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L2-18-2",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-19-2",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L2-18-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L2-18-2",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 3.233
+        },
+        {
+          "supportId": "S-L2-19-2",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 3.233
+        },
+        {
+          "supportId": "S-L2-18-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 3.233
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 9.7,
+        "measuredKg": 9.7,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 3800,
+              "v": 600
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 4000,
+              "v": 600
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 3800,
+              "v": 800
+            },
+            {
+              "id": "S-L2-18-2",
+              "kind": "support",
+              "u": 3800,
+              "v": 600
+            },
+            {
+              "id": "S-L2-19-2",
+              "kind": "support",
+              "u": 4000,
+              "v": 600
+            },
+            {
+              "id": "S-L2-18-3",
+              "kind": "support",
+              "u": 3800,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 3800,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 4000,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 3800,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-18-2",
+              "kind": "support",
+              "u": 3800,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-19-2",
+              "kind": "support",
+              "u": 4000,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-18-3",
+              "kind": "support",
+              "u": 3800,
+              "v": 1200
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-18-2",
+              "kind": "support",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-19-2",
+              "kind": "support",
+              "u": 600,
+              "v": 1200
+            },
+            {
+              "id": "S-L2-18-3",
+              "kind": "support",
+              "u": 800,
+              "v": 1200
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-354faf5987e746ec",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-06",
+      "sigNo": "ZQ-C-DEMO-0006",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L3",
+      "caseId": "BASE-3P-06",
+      "artifactId": "ART-3P-06",
+      "modelId": "MV-05",
+      "name": "青铜甗",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L3-01-0",
+        "S-L3-05-0",
+        "S-L3-03-2"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L3-01-0",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-05-0",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-03-2",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L3-01-0",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        },
+        {
+          "supportId": "S-L3-05-0",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        },
+        {
+          "supportId": "S-L3-03-2",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 31.5,
+        "measuredKg": 31.5,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1200,
+              "v": 200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 600
+            },
+            {
+              "id": "S-L3-01-0",
+              "kind": "support",
+              "u": 400,
+              "v": 200
+            },
+            {
+              "id": "S-L3-05-0",
+              "kind": "support",
+              "u": 1200,
+              "v": 200
+            },
+            {
+              "id": "S-L3-03-2",
+              "kind": "support",
+              "u": 800,
+              "v": 600
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1200,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-01-0",
+              "kind": "support",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-05-0",
+              "kind": "support",
+              "u": 1200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-03-2",
+              "kind": "support",
+              "u": 800,
+              "v": 2100
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-01-0",
+              "kind": "support",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-05-0",
+              "kind": "support",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-03-2",
+              "kind": "support",
+              "u": 600,
+              "v": 2100
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-183b32c11c5080db",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-07",
+      "sigNo": "ZQ-C-DEMO-0007",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L3",
+      "caseId": "BASE-3P-07",
+      "artifactId": "ART-3P-07",
+      "modelId": "MV-06",
+      "name": "珐琅彩碗（三足托）",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L3-08-1",
+        "S-L3-10-1",
+        "S-L3-11-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L3-08-1",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-10-1",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-11-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L3-08-1",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 2.467
+        },
+        {
+          "supportId": "S-L3-10-1",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 2.467
+        },
+        {
+          "supportId": "S-L3-11-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 2.467
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 7.4,
+        "measuredKg": 7.4,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 1800,
+              "v": 400
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 2200,
+              "v": 400
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2400,
+              "v": 800
+            },
+            {
+              "id": "S-L3-08-1",
+              "kind": "support",
+              "u": 1800,
+              "v": 400
+            },
+            {
+              "id": "S-L3-10-1",
+              "kind": "support",
+              "u": 2200,
+              "v": 400
+            },
+            {
+              "id": "S-L3-11-3",
+              "kind": "support",
+              "u": 2400,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 1800,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 2200,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2400,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-08-1",
+              "kind": "support",
+              "u": 1800,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-10-1",
+              "kind": "support",
+              "u": 2200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-11-3",
+              "kind": "support",
+              "u": 2400,
+              "v": 2100
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-08-1",
+              "kind": "support",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-10-1",
+              "kind": "support",
+              "u": 400,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-11-3",
+              "kind": "support",
+              "u": 800,
+              "v": 2100
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-21f8b498ae070786",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-08",
+      "sigNo": "ZQ-C-DEMO-0008",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L3",
+      "caseId": "BASE-3P-08",
+      "artifactId": "ART-3P-08",
+      "modelId": "MV-07",
+      "name": "白釉观音像（三足座）",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L3-16-0",
+        "S-L3-17-0",
+        "S-L3-17-2"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L3-16-0",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-17-0",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L3-17-2",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L3-16-0",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 7.367
+        },
+        {
+          "supportId": "S-L3-17-0",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 7.367
+        },
+        {
+          "supportId": "S-L3-17-2",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 7.367
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 22.1,
+        "measuredKg": 22.1,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 3400,
+              "v": 200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 3600,
+              "v": 200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 3600,
+              "v": 600
+            },
+            {
+              "id": "S-L3-16-0",
+              "kind": "support",
+              "u": 3400,
+              "v": 200
+            },
+            {
+              "id": "S-L3-17-0",
+              "kind": "support",
+              "u": 3600,
+              "v": 200
+            },
+            {
+              "id": "S-L3-17-2",
+              "kind": "support",
+              "u": 3600,
+              "v": 600
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 3400,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 3600,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 3600,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-16-0",
+              "kind": "support",
+              "u": 3400,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-17-0",
+              "kind": "support",
+              "u": 3600,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-17-2",
+              "kind": "support",
+              "u": 3600,
+              "v": 2100
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-16-0",
+              "kind": "support",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-17-0",
+              "kind": "support",
+              "u": 200,
+              "v": 2100
+            },
+            {
+              "id": "S-L3-17-2",
+              "kind": "support",
+              "u": 600,
+              "v": 2100
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-65ddc5218d6a4a1c",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-09",
+      "sigNo": "ZQ-C-DEMO-0009",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L4",
+      "caseId": "BASE-3P-09",
+      "artifactId": "ART-3P-09",
+      "modelId": "MV-08",
+      "name": "黑漆描金长方匣",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L4-03-1",
+        "S-L4-06-1",
+        "S-L4-04-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L4-03-1",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-06-1",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-04-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L4-03-1",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 4.633
+        },
+        {
+          "supportId": "S-L4-06-1",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 4.633
+        },
+        {
+          "supportId": "S-L4-04-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 4.633
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 13.9,
+        "measuredKg": 13.9,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 800,
+              "v": 400
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1400,
+              "v": 400
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 1000,
+              "v": 800
+            },
+            {
+              "id": "S-L4-03-1",
+              "kind": "support",
+              "u": 800,
+              "v": 400
+            },
+            {
+              "id": "S-L4-06-1",
+              "kind": "support",
+              "u": 1400,
+              "v": 400
+            },
+            {
+              "id": "S-L4-04-3",
+              "kind": "support",
+              "u": 1000,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 800,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 1400,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 1000,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-03-1",
+              "kind": "support",
+              "u": 800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-06-1",
+              "kind": "support",
+              "u": 1400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-04-3",
+              "kind": "support",
+              "u": 1000,
+              "v": 3000
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-03-1",
+              "kind": "support",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-06-1",
+              "kind": "support",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-04-3",
+              "kind": "support",
+              "u": 800,
+              "v": 3000
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-b427f5cecd1decd5",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-10",
+      "sigNo": "ZQ-C-DEMO-0010",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L4",
+      "caseId": "BASE-3P-10",
+      "artifactId": "ART-3P-10",
+      "modelId": "MV-09",
+      "name": "紫砂大壶（三足）",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L4-12-2",
+        "S-L4-14-2",
+        "S-L4-13-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L4-12-2",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-14-2",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-13-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L4-12-2",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 2.267
+        },
+        {
+          "supportId": "S-L4-14-2",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 2.267
+        },
+        {
+          "supportId": "S-L4-13-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 2.267
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 6.8,
+        "measuredKg": 6.8,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 2600,
+              "v": 600
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 3000,
+              "v": 600
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2800,
+              "v": 800
+            },
+            {
+              "id": "S-L4-12-2",
+              "kind": "support",
+              "u": 2600,
+              "v": 600
+            },
+            {
+              "id": "S-L4-14-2",
+              "kind": "support",
+              "u": 3000,
+              "v": 600
+            },
+            {
+              "id": "S-L4-13-3",
+              "kind": "support",
+              "u": 2800,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 2600,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 3000,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 2800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-12-2",
+              "kind": "support",
+              "u": 2600,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-14-2",
+              "kind": "support",
+              "u": 3000,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-13-3",
+              "kind": "support",
+              "u": 2800,
+              "v": 3000
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 600,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 600,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-12-2",
+              "kind": "support",
+              "u": 600,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-14-2",
+              "kind": "support",
+              "u": 600,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-13-3",
+              "kind": "support",
+              "u": 800,
+              "v": 3000
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-cccb19319089e97a",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-11",
+      "sigNo": "ZQ-C-DEMO-0011",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L4",
+      "caseId": "BASE-3P-11",
+      "artifactId": "ART-3P-11",
+      "modelId": "MV-02",
+      "name": "铜鎏金三足鼎",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L4-20-0",
+        "S-L4-23-0",
+        "S-L4-22-2"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L4-20-0",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-23-0",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-22-2",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L4-20-0",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        },
+        {
+          "supportId": "S-L4-23-0",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        },
+        {
+          "supportId": "S-L4-22-2",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 8.067
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 24.2,
+        "measuredKg": 24.2,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 4200,
+              "v": 200
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 4800,
+              "v": 200
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 4600,
+              "v": 600
+            },
+            {
+              "id": "S-L4-20-0",
+              "kind": "support",
+              "u": 4200,
+              "v": 200
+            },
+            {
+              "id": "S-L4-23-0",
+              "kind": "support",
+              "u": 4800,
+              "v": 200
+            },
+            {
+              "id": "S-L4-22-2",
+              "kind": "support",
+              "u": 4600,
+              "v": 600
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 4200,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 4800,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 4600,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-20-0",
+              "kind": "support",
+              "u": 4200,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-23-0",
+              "kind": "support",
+              "u": 4800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-22-2",
+              "kind": "support",
+              "u": 4600,
+              "v": 3000
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 200,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 200,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 600,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-20-0",
+              "kind": "support",
+              "u": 200,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-23-0",
+              "kind": "support",
+              "u": 200,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-22-2",
+              "kind": "support",
+              "u": 600,
+              "v": 3000
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-993a71caec0d7759",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    },
+    {
+      "signatureId": "SIG-ART-3P-12",
+      "sigNo": "ZQ-C-DEMO-0012",
+      "kind": "support-signature",
+      "cabinetId": "C-DEMO",
+      "shelfId": "SH-L4",
+      "caseId": "BASE-3P-12",
+      "artifactId": "ART-3P-12",
+      "modelId": "MV-05",
+      "name": "青铜甗",
+      "verdict": "stable-three",
+      "contactSupportIds": [
+        "S-L4-24-1",
+        "S-L4-28-1",
+        "S-L4-26-3"
+      ],
+      "contacts": [
+        {
+          "supportId": "S-L4-24-1",
+          "footId": "F1",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-28-1",
+          "footId": "F2",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        },
+        {
+          "supportId": "S-L4-26-3",
+          "footId": "F3",
+          "gap": 0,
+          "horizontalGap": 0,
+          "verticalGap": 0
+        }
+      ],
+      "loadDistribution": [
+        {
+          "supportId": "S-L4-24-1",
+          "footId": "F1",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        },
+        {
+          "supportId": "S-L4-28-1",
+          "footId": "F2",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        },
+        {
+          "supportId": "S-L4-26-3",
+          "footId": "F3",
+          "lambda": 0.333333333,
+          "reactionKg": 10.5
+        }
+      ],
+      "weightCheck": {
+        "declaredKg": 31.5,
+        "measuredKg": 31.5,
+        "deltaKg": 0,
+        "ok": true
+      },
+      "threeViews": {
+        "top": {
+          "name": "俯视",
+          "plane": "XY",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 5000,
+              "v": 400
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 5800,
+              "v": 400
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 5400,
+              "v": 800
+            },
+            {
+              "id": "S-L4-24-1",
+              "kind": "support",
+              "u": 5000,
+              "v": 400
+            },
+            {
+              "id": "S-L4-28-1",
+              "kind": "support",
+              "u": 5800,
+              "v": 400
+            },
+            {
+              "id": "S-L4-26-3",
+              "kind": "support",
+              "u": 5400,
+              "v": 800
+            }
+          ]
+        },
+        "front": {
+          "name": "正视",
+          "plane": "XZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 5000,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 5800,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 5400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-24-1",
+              "kind": "support",
+              "u": 5000,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-28-1",
+              "kind": "support",
+              "u": 5800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-26-3",
+              "kind": "support",
+              "u": 5400,
+              "v": 3000
+            }
+          ]
+        },
+        "side": {
+          "name": "侧视",
+          "plane": "YZ",
+          "points": [
+            {
+              "id": "F1",
+              "kind": "foot",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "F2",
+              "kind": "foot",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "F3",
+              "kind": "foot",
+              "u": 800,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-24-1",
+              "kind": "support",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-28-1",
+              "kind": "support",
+              "u": 400,
+              "v": 3000
+            },
+            {
+              "id": "S-L4-26-3",
+              "kind": "support",
+              "u": 800,
+              "v": 3000
+            }
+          ]
+        }
+      },
+      "seal": "SEAL-018802157a8e0c9e",
+      "computedBy": "cold-native-contact",
+      "reviewer": "布展员·验收台",
+      "status": "issued"
+    }
+  ],
+  "moveBeforeAfter": {
+    "shift": [
+      1000000,
+      0,
+      0
+    ],
+    "originAfter": [
+      1000000,
+      0,
+      0
+    ],
+    "allStable": true,
+    "items": [
+      {
+        "caseId": "BASE-3P-01",
+        "artifactId": "ART-3P-01",
+        "signatureId": "SIG-ART-3P-01",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-ccfd266587d0f1ff",
+        "sealAfter": "SEAL-ccfd266587d0f1ff"
+      },
+      {
+        "caseId": "BASE-3P-02",
+        "artifactId": "ART-3P-02",
+        "signatureId": "SIG-ART-3P-02",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-17124c776d3275d5",
+        "sealAfter": "SEAL-17124c776d3275d5"
+      },
+      {
+        "caseId": "BASE-3P-03",
+        "artifactId": "ART-3P-03",
+        "signatureId": "SIG-ART-3P-03",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-d26ddb7b5875358f",
+        "sealAfter": "SEAL-d26ddb7b5875358f"
+      },
+      {
+        "caseId": "BASE-3P-04",
+        "artifactId": "ART-3P-04",
+        "signatureId": "SIG-ART-3P-04",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-0aae7ed40ab2ef32",
+        "sealAfter": "SEAL-0aae7ed40ab2ef32"
+      },
+      {
+        "caseId": "BASE-3P-05",
+        "artifactId": "ART-3P-05",
+        "signatureId": "SIG-ART-3P-05",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-354faf5987e746ec",
+        "sealAfter": "SEAL-354faf5987e746ec"
+      },
+      {
+        "caseId": "BASE-3P-06",
+        "artifactId": "ART-3P-06",
+        "signatureId": "SIG-ART-3P-06",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-183b32c11c5080db",
+        "sealAfter": "SEAL-183b32c11c5080db"
+      },
+      {
+        "caseId": "BASE-3P-07",
+        "artifactId": "ART-3P-07",
+        "signatureId": "SIG-ART-3P-07",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-21f8b498ae070786",
+        "sealAfter": "SEAL-21f8b498ae070786"
+      },
+      {
+        "caseId": "BASE-3P-08",
+        "artifactId": "ART-3P-08",
+        "signatureId": "SIG-ART-3P-08",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-65ddc5218d6a4a1c",
+        "sealAfter": "SEAL-65ddc5218d6a4a1c"
+      },
+      {
+        "caseId": "BASE-3P-09",
+        "artifactId": "ART-3P-09",
+        "signatureId": "SIG-ART-3P-09",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-b427f5cecd1decd5",
+        "sealAfter": "SEAL-b427f5cecd1decd5"
+      },
+      {
+        "caseId": "BASE-3P-10",
+        "artifactId": "ART-3P-10",
+        "signatureId": "SIG-ART-3P-10",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-cccb19319089e97a",
+        "sealAfter": "SEAL-cccb19319089e97a"
+      },
+      {
+        "caseId": "BASE-3P-11",
+        "artifactId": "ART-3P-11",
+        "signatureId": "SIG-ART-3P-11",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-993a71caec0d7759",
+        "sealAfter": "SEAL-993a71caec0d7759"
+      },
+      {
+        "caseId": "BASE-3P-12",
+        "artifactId": "ART-3P-12",
+        "signatureId": "SIG-ART-3P-12",
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": true,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-018802157a8e0c9e",
+        "sealAfter": "SEAL-018802157a8e0c9e"
+      },
+      {
+        "caseId": "BASE-2P-01",
+        "artifactId": "ART-2P-01",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-cb2a741c3ac56c95",
+        "sealAfter": "SEAL-cb2a741c3ac56c95"
+      },
+      {
+        "caseId": "BASE-2P-02",
+        "artifactId": "ART-2P-02",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-9c94d2c3add98f07",
+        "sealAfter": "SEAL-9c94d2c3add98f07"
+      },
+      {
+        "caseId": "BASE-2P-03",
+        "artifactId": "ART-2P-03",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-405a4e18be26d98a",
+        "sealAfter": "SEAL-405a4e18be26d98a"
+      },
+      {
+        "caseId": "BASE-2P-04",
+        "artifactId": "ART-2P-04",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-2e8579d5df9f7103",
+        "sealAfter": "SEAL-2e8579d5df9f7103"
+      },
+      {
+        "caseId": "BASE-2P-05",
+        "artifactId": "ART-2P-05",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-a1014e438f754369",
+        "sealAfter": "SEAL-a1014e438f754369"
+      },
+      {
+        "caseId": "BASE-2P-06",
+        "artifactId": "ART-2P-06",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-eec1040957016ffa",
+        "sealAfter": "SEAL-eec1040957016ffa"
+      },
+      {
+        "caseId": "BASE-2P-07",
+        "artifactId": "ART-2P-07",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-f0cb88cc9d87d238",
+        "sealAfter": "SEAL-f0cb88cc9d87d238"
+      },
+      {
+        "caseId": "BASE-2P-08",
+        "artifactId": "ART-2P-08",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-138e4d79663954ef",
+        "sealAfter": "SEAL-138e4d79663954ef"
+      },
+      {
+        "caseId": "BASE-2P-09",
+        "artifactId": "ART-2P-09",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-9da1a5e1defba489",
+        "sealAfter": "SEAL-9da1a5e1defba489"
+      },
+      {
+        "caseId": "BASE-2P-10",
+        "artifactId": "ART-2P-10",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-871108646ca800ca",
+        "sealAfter": "SEAL-871108646ca800ca"
+      },
+      {
+        "caseId": "BASE-2P-11",
+        "artifactId": "ART-2P-11",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-221219cc9d7fca71",
+        "sealAfter": "SEAL-221219cc9d7fca71"
+      },
+      {
+        "caseId": "BASE-2P-12",
+        "artifactId": "ART-2P-12",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-8a7e03f5ca4a8506",
+        "sealAfter": "SEAL-8a7e03f5ca4a8506"
+      },
+      {
+        "caseId": "BASE-SP-01",
+        "artifactId": "ART-SP-01",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-1bc711c88809c99a",
+        "sealAfter": "SEAL-1bc711c88809c99a"
+      },
+      {
+        "caseId": "BASE-SP-02",
+        "artifactId": "ART-SP-02",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-01e1d2f425b3aff5",
+        "sealAfter": "SEAL-01e1d2f425b3aff5"
+      },
+      {
+        "caseId": "BASE-SP-03",
+        "artifactId": "ART-SP-03",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-26aac2e4422553b5",
+        "sealAfter": "SEAL-26aac2e4422553b5"
+      },
+      {
+        "caseId": "BASE-SP-04",
+        "artifactId": "ART-SP-04",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-8025efba45442d7f",
+        "sealAfter": "SEAL-8025efba45442d7f"
+      },
+      {
+        "caseId": "BASE-SP-05",
+        "artifactId": "ART-SP-05",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-981096d85f893fa7",
+        "sealAfter": "SEAL-981096d85f893fa7"
+      },
+      {
+        "caseId": "BASE-SP-06",
+        "artifactId": "ART-SP-06",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-0ce2740038c4a828",
+        "sealAfter": "SEAL-0ce2740038c4a828"
+      },
+      {
+        "caseId": "BASE-SP-07",
+        "artifactId": "ART-SP-07",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-3bbc44ed982d4f1c",
+        "sealAfter": "SEAL-3bbc44ed982d4f1c"
+      },
+      {
+        "caseId": "BASE-SP-08",
+        "artifactId": "ART-SP-08",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-a53e89cead6e59c2",
+        "sealAfter": "SEAL-a53e89cead6e59c2"
+      },
+      {
+        "caseId": "BASE-SP-09",
+        "artifactId": "ART-SP-09",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-dca4a8790639c247",
+        "sealAfter": "SEAL-dca4a8790639c247"
+      },
+      {
+        "caseId": "BASE-SP-10",
+        "artifactId": "ART-SP-10",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-579f876cd7d8cd45",
+        "sealAfter": "SEAL-579f876cd7d8cd45"
+      },
+      {
+        "caseId": "BASE-SP-11",
+        "artifactId": "ART-SP-11",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-1911c70a30438a8e",
+        "sealAfter": "SEAL-1911c70a30438a8e"
+      },
+      {
+        "caseId": "BASE-SP-12",
+        "artifactId": "ART-SP-12",
+        "signatureId": null,
+        "artifactIdentityUnchanged": true,
+        "signatureIdentityUnchanged": null,
+        "verdictSame": true,
+        "contactIdsSame": true,
+        "contactsSame": true,
+        "gapMaxDiff": 0,
+        "sealSame": true,
+        "sealBefore": "SEAL-c00f788aa6b4abd5",
+        "sealAfter": "SEAL-c00f788aa6b4abd5"
+      }
+    ]
+  },
+  "drills": {
+    "duplicateIdentity": {
+      "shift": [
+        1000000,
+        0,
+        0
+      ],
+      "separationMm": 5400,
+      "distinctSignatureIds": true,
+      "distinctArtifactIds": true,
+      "moveAllStable": true,
+      "signatures": [
+        {
+          "signatureId": "SIG-ART-3P-01",
+          "sigNo": "ZQ-C-DEMO-0001",
+          "artifactId": "ART-3P-01",
+          "contactSupportIds": [
+            "S-L1-01-1",
+            "S-L1-03-1",
+            "S-L1-02-3"
+          ],
+          "seal": "SEAL-ccfd266587d0f1ff"
+        },
+        {
+          "signatureId": "SIG-ART-3P-02",
+          "sigNo": "ZQ-C-DEMO-0002",
+          "artifactId": "ART-3P-02",
+          "contactSupportIds": [
+            "S-L1-28-1",
+            "S-L1-30-1",
+            "S-L1-29-3"
+          ],
+          "seal": "SEAL-17124c776d3275d5"
+        }
+      ],
+      "moveItems": [
+        {
+          "caseId": "BASE-3P-01",
+          "artifactId": "ART-3P-01",
+          "signatureId": "SIG-ART-3P-01",
+          "artifactIdentityUnchanged": true,
+          "signatureIdentityUnchanged": true,
+          "verdictSame": true,
+          "contactIdsSame": true,
+          "contactsSame": true,
+          "gapMaxDiff": 0,
+          "sealSame": true
+        },
+        {
+          "caseId": "BASE-3P-02",
+          "artifactId": "ART-3P-02",
+          "signatureId": "SIG-ART-3P-02",
+          "artifactIdentityUnchanged": true,
+          "signatureIdentityUnchanged": true,
+          "verdictSame": true,
+          "contactIdsSame": true,
+          "contactsSame": true,
+          "gapMaxDiff": 0,
+          "sealSame": true
+        }
+      ]
+    },
+    "originShiftCrossCheck": {
+      "shift": [
+        1000000,
+        0,
+        0
+      ],
+      "allMatch": true,
+      "results": [
+        {
+          "caseId": "BASE-3P-01",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-02",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-03",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-04",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-05",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-06",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-07",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-08",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-09",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-10",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-11",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-3P-12",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-01",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-02",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-03",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-04",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-05",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-06",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-07",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-08",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-09",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-10",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-11",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-2P-12",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-01",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-02",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-03",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-04",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-05",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-06",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-07",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-08",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-09",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-10",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-11",
+          "ok": true,
+          "maxGapDiff": 0
+        },
+        {
+          "caseId": "BASE-SP-12",
+          "ok": true,
+          "maxGapDiff": 0
+        }
+      ]
+    },
+    "packTransferColdSign": {
+      "shift": [
+        1000000,
+        0,
+        0
+      ],
+      "originAfter": [
+        1000000,
+        0,
+        0
+      ],
+      "coldCacheReads": 0,
+      "issuedCount": 12,
+      "rejectedCount": 24,
+      "bracketContactIds": [
+        "S-BRK-A-LOAD",
+        "S-L2-26-3"
+      ],
+      "bracketExcludesFloat": true,
+      "trapSuspendedContacts": [],
+      "reverifyAllStable": true,
+      "projectionTrapCaseCount": 34,
+      "trapHighlights": [
+        {
+          "caseId": "BASE-2P-03",
+          "footId": "F1",
+          "xy": [
+            5300,
+            700
+          ],
+          "hits": [
+            {
+              "supportId": "S-BRK-A-LOAD",
+              "distance": 0,
+              "capturedZ": 1200,
+              "supportKind": "adjustable"
+            },
+            {
+              "supportId": "S-BRK-A-FLOAT",
+              "distance": 0,
+              "capturedZ": 1260,
+              "supportKind": "floating"
+            }
+          ]
+        },
+        {
+          "caseId": "BASE-SP-09",
+          "footId": "F1",
+          "xy": [
+            5300,
+            700
+          ],
+          "hits": [
+            {
+              "supportId": "S-BRK-A-LOAD",
+              "distance": 0,
+              "capturedZ": 1200,
+              "supportKind": "adjustable"
+            },
+            {
+              "supportId": "S-BRK-A-FLOAT",
+              "distance": 0,
+              "capturedZ": 1260,
+              "supportKind": "floating"
+            }
+          ]
+        },
+        {
+          "caseId": "BASE-SP-10",
+          "footId": "F1",
+          "xy": [
+            5300,
+            700
+          ],
+          "hits": [
+            {
+              "supportId": "S-BRK-A-LOAD",
+              "distance": 0,
+              "capturedZ": 1200,
+              "supportKind": "adjustable"
+            },
+            {
+              "supportId": "S-BRK-A-FLOAT",
+              "distance": 0,
+              "capturedZ": 1260,
+              "supportKind": "floating"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

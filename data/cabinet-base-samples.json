@@ -1,0 +1,3572 @@
+{
+  "title": "展柜摆放验收·实摆底样 36 件",
+  "generatedAt": "2026-12-10T04:24:35.584Z",
+  "cabinet": {
+    "id": "C-DEMO",
+    "name": "主展柜 A（四层板 + 托架 A）",
+    "origin": [
+      0,
+      0,
+      0
+    ]
+  },
+  "counts": {
+    "three_point": 12,
+    "two_point": 12,
+    "suspended": 12
+  },
+  "cases": [
+    {
+      "caseId": "BASE-3P-01",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-01",
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6
+      },
+      "model": {
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6,
+        "com": [
+          200,
+          133.3333333333,
+          260
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-01",
+        "artifactId": "ART-3P-01",
+        "modelId": "MV-01",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              400,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              600,
+              800,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        600,
+        533.3333333333001
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L1-01-1",
+          "S-L1-03-1",
+          "S-L1-02-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": "ART-3P-02"
+      },
+      "weighing": {
+        "scaleKg": 18.6
+      },
+      "note": "同款青花瓶·左端（与 BASE-3P-02 为同款藏品，两件分置一层板左右两端，中间隔约 5.4m 空柜）"
+    },
+    {
+      "caseId": "BASE-3P-02",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-02",
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6
+      },
+      "model": {
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6,
+        "com": [
+          200,
+          133.3333333333,
+          260
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-02",
+        "artifactId": "ART-3P-02",
+        "modelId": "MV-01",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5800,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              6200,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              6000,
+              800,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        6000,
+        533.3333333333001
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L1-28-1",
+          "S-L1-30-1",
+          "S-L1-29-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": "ART-3P-02"
+      },
+      "weighing": {
+        "scaleKg": 18.6
+      },
+      "note": "同款青花瓶·右端（与 BASE-3P-02 为同款藏品，两件分置一层板左右两端，中间隔约 5.4m 空柜）"
+    },
+    {
+      "caseId": "BASE-3P-03",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-03",
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2
+      },
+      "model": {
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          420
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-03",
+        "artifactId": "ART-3P-03",
+        "modelId": "MV-02",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              600,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1200,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1000,
+              600,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        933.3333333333001,
+        333.3333333333
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L2-02-0",
+          "S-L2-05-0",
+          "S-L2-04-2"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 24.2
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-04",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-04",
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8
+      },
+      "model": {
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8,
+        "com": [
+          133.3333333333,
+          133.3333333333,
+          300
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-04",
+        "artifactId": "ART-3P-04",
+        "modelId": "MV-03",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2200,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              2600,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2200,
+              600,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2333.3333333333,
+        333.3333333333
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L2-10-0",
+          "S-L2-12-0",
+          "S-L2-10-2"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 15.8
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-05",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-05",
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7
+      },
+      "model": {
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7,
+        "com": [
+          66.6666666667,
+          66.6666666667,
+          180
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-05",
+        "artifactId": "ART-3P-05",
+        "modelId": "MV-04",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              3800,
+              600,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              4000,
+              600,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              3800,
+              800,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        3866.6666666667,
+        666.6666666666999
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L2-18-2",
+          "S-L2-19-2",
+          "S-L2-18-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 9.7
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-06",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-06",
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5
+      },
+      "model": {
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5,
+        "com": [
+          400,
+          133.3333333333,
+          520
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-06",
+        "artifactId": "ART-3P-06",
+        "modelId": "MV-05",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              400,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1200,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              800,
+              600,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        800,
+        333.3333333333
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L3-01-0",
+          "S-L3-05-0",
+          "S-L3-03-2"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 31.5
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-07",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-07",
+        "modelId": "MV-06",
+        "name": "珐琅彩碗（三足托）",
+        "category": "瓷器",
+        "weightKg": 7.4
+      },
+      "model": {
+        "modelId": "MV-06",
+        "name": "珐琅彩碗（三足托）",
+        "category": "瓷器",
+        "weightKg": 7.4,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          160
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              600,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-07",
+        "artifactId": "ART-3P-07",
+        "modelId": "MV-06",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1800,
+              400,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              2200,
+              400,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2400,
+              800,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2133.3333333333,
+        533.3333333333001
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L3-08-1",
+          "S-L3-10-1",
+          "S-L3-11-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 7.4
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-08",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-08",
+        "modelId": "MV-07",
+        "name": "白釉观音像（三足座）",
+        "category": "瓷器",
+        "weightKg": 22.1
+      },
+      "model": {
+        "modelId": "MV-07",
+        "name": "白釉观音像（三足座）",
+        "category": "瓷器",
+        "weightKg": 22.1,
+        "com": [
+          133.3333333333,
+          133.3333333333,
+          640
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-08",
+        "artifactId": "ART-3P-08",
+        "modelId": "MV-07",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              3400,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3600,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              3600,
+              600,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        3533.3333333333,
+        333.3333333333
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L3-16-0",
+          "S-L3-17-0",
+          "S-L3-17-2"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 22.1
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-09",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-09",
+        "modelId": "MV-08",
+        "name": "黑漆描金长方匣",
+        "category": "漆器",
+        "weightKg": 13.9
+      },
+      "model": {
+        "modelId": "MV-08",
+        "name": "黑漆描金长方匣",
+        "category": "漆器",
+        "weightKg": 13.9,
+        "com": [
+          266.6666666667,
+          133.3333333333,
+          210
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-09",
+        "artifactId": "ART-3P-09",
+        "modelId": "MV-08",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              800,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1400,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1000,
+              800,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        1066.6666666667,
+        533.3333333333001
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L4-03-1",
+          "S-L4-06-1",
+          "S-L4-04-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 13.9
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-10",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-10",
+        "modelId": "MV-09",
+        "name": "紫砂大壶（三足）",
+        "category": "陶器",
+        "weightKg": 6.8
+      },
+      "model": {
+        "modelId": "MV-09",
+        "name": "紫砂大壶（三足）",
+        "category": "陶器",
+        "weightKg": 6.8,
+        "com": [
+          200,
+          66.6666666667,
+          190
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-10",
+        "artifactId": "ART-3P-10",
+        "modelId": "MV-09",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2600,
+              600,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3000,
+              600,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2800,
+              800,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2800,
+        666.6666666666999
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L4-12-2",
+          "S-L4-14-2",
+          "S-L4-13-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 6.8
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-11",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-11",
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2
+      },
+      "model": {
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          420
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-11",
+        "artifactId": "ART-3P-11",
+        "modelId": "MV-02",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              4200,
+              200,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              4800,
+              200,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              4600,
+              600,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        4533.3333333333,
+        333.3333333333
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L4-20-0",
+          "S-L4-23-0",
+          "S-L4-22-2"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 24.2
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-3P-12",
+      "scenario": "three_point",
+      "scenarioLabel": "三点稳托",
+      "artifact": {
+        "artifactId": "ART-3P-12",
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5
+      },
+      "model": {
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5,
+        "com": [
+          400,
+          133.3333333333,
+          520
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-3P-12",
+        "artifactId": "ART-3P-12",
+        "modelId": "MV-05",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5000,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5800,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5400,
+              800,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        5400,
+        533.3333333333001
+      ],
+      "expectation": {
+        "verdict": "stable-three",
+        "decision": "approved",
+        "contactSupportIds": [
+          "S-L4-24-1",
+          "S-L4-28-1",
+          "S-L4-26-3"
+        ],
+        "contactCount": 3,
+        "reasonCode": "stable-triangle",
+        "duplicateOf": null
+      },
+      "weighing": {
+        "scaleKg": 31.5
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-01",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-01",
+        "modelId": "MP-01",
+        "name": "青瓷莲瓣纹尊",
+        "category": "瓷器",
+        "weightKg": 12.4
+      },
+      "model": {
+        "modelId": "MP-01",
+        "name": "青瓷莲瓣纹尊",
+        "category": "瓷器",
+        "weightKg": 12.4,
+        "com": [
+          190,
+          122.3333333333,
+          240
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              173,
+              367,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-01",
+        "artifactId": "ART-2P-01",
+        "modelId": "MP-01",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1000,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1400,
+              400,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1173,
+              767,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        1190,
+        522.3333333333001
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L1-04-1",
+          "S-L1-06-1"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 12.4
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-02",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-02",
+        "modelId": "MP-02",
+        "name": "灰陶彩绘三足盘",
+        "category": "陶器",
+        "weightKg": 10.2
+      },
+      "model": {
+        "modelId": "MP-02",
+        "name": "灰陶彩绘三足盘",
+        "category": "陶器",
+        "weightKg": 10.2,
+        "com": [
+          295.6666666667,
+          81,
+          150
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              287,
+              243,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-02",
+        "artifactId": "ART-2P-02",
+        "modelId": "MP-02",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2600,
+              600,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3200,
+              600,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2887,
+              843,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2895.6666666667,
+        681
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L1-12-2",
+          "S-L1-15-2"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 10.2
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-03",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-03",
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16
+      },
+      "model": {
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16,
+        "com": [
+          186,
+          47.3333333333,
+          90
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              158,
+              142,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-03",
+        "artifactId": "ART-2P-03",
+        "modelId": "MP-03",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5300,
+              700,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5400,
+              800,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5150,
+              650,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-BRK-A-LOAD",
+          "S-L2-26-3"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts",
+        "forbiddenSupportIds": [
+          "S-BRK-A-FLOAT"
+        ]
+      },
+      "weighing": {
+        "scaleKg": 16
+      },
+      "note": "F1 压托架真承重点；同投影的悬空活动托点高 60mm，原生三维查询不得计入"
+    },
+    {
+      "caseId": "BASE-2P-04",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-04",
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16
+      },
+      "model": {
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16,
+        "com": [
+          186,
+          47.3333333333,
+          90
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              158,
+              142,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-04",
+        "artifactId": "ART-2P-04",
+        "modelId": "MP-03",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              3000,
+              800,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3400,
+              800,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              3158,
+              942,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        3186,
+        847.3333333333
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L2-14-3",
+          "S-L2-16-3"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 16
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-05",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-05",
+        "modelId": "MP-04",
+        "name": "铜错银犀形镇",
+        "category": "青铜器",
+        "weightKg": 8.9
+      },
+      "model": {
+        "modelId": "MP-04",
+        "name": "铜错银犀形镇",
+        "category": "青铜器",
+        "weightKg": 8.9,
+        "com": [
+          97,
+          103,
+          120
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              91,
+              309,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-05",
+        "artifactId": "ART-2P-05",
+        "modelId": "MP-04",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1400,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1600,
+              200,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1491,
+              509,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        1497,
+        303
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L3-06-0",
+          "S-L3-07-0"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 8.9
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-06",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-06",
+        "modelId": "MP-05",
+        "name": "木雕金漆佛像",
+        "category": "木雕",
+        "weightKg": 14.6
+      },
+      "model": {
+        "modelId": "MP-05",
+        "name": "木雕金漆佛像",
+        "category": "木雕",
+        "weightKg": 14.6,
+        "com": [
+          404,
+          119.3333333333,
+          480
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              412,
+              358,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-06",
+        "artifactId": "ART-2P-06",
+        "modelId": "MP-05",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2200,
+              400,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3000,
+              400,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2612,
+              758,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2604,
+        519.3333333333001
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L3-10-1",
+          "S-L3-14-1"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 14.6
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-07",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-07",
+        "modelId": "MP-06",
+        "name": "玻璃料器双耳瓶",
+        "category": "料器",
+        "weightKg": 5.3
+      },
+      "model": {
+        "modelId": "MP-06",
+        "name": "玻璃料器双耳瓶",
+        "category": "料器",
+        "weightKg": 5.3,
+        "com": [
+          200,
+          45.6666666667,
+          330
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              137,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-07",
+        "artifactId": "ART-2P-07",
+        "modelId": "MP-06",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              4200,
+              600,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              4600,
+              600,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              4400,
+              737,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        4400,
+        645.6666666667
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L3-20-2",
+          "S-L3-22-2"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 5.3
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-08",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-08",
+        "modelId": "MP-01",
+        "name": "青瓷莲瓣纹尊",
+        "category": "瓷器",
+        "weightKg": 12.4
+      },
+      "model": {
+        "modelId": "MP-01",
+        "name": "青瓷莲瓣纹尊",
+        "category": "瓷器",
+        "weightKg": 12.4,
+        "com": [
+          190,
+          122.3333333333,
+          240
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              173,
+              367,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-08",
+        "artifactId": "ART-2P-08",
+        "modelId": "MP-01",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              600,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1000,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              773,
+              767,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        790,
+        522.3333333333001
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L4-02-1",
+          "S-L4-04-1"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 12.4
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-09",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-09",
+        "modelId": "MP-02",
+        "name": "灰陶彩绘三足盘",
+        "category": "陶器",
+        "weightKg": 10.2
+      },
+      "model": {
+        "modelId": "MP-02",
+        "name": "灰陶彩绘三足盘",
+        "category": "陶器",
+        "weightKg": 10.2,
+        "com": [
+          295.6666666667,
+          81,
+          150
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              287,
+              243,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-09",
+        "artifactId": "ART-2P-09",
+        "modelId": "MP-02",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2200,
+              800,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              2800,
+              800,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2487,
+              1043,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        2495.6666666667,
+        881
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L4-10-3",
+          "S-L4-13-3"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 10.2
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-10",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-10",
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16
+      },
+      "model": {
+        "modelId": "MP-03",
+        "name": "石砚（双足+斜撑）",
+        "category": "石器",
+        "weightKg": 16,
+        "com": [
+          186,
+          47.3333333333,
+          90
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              158,
+              142,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-10",
+        "artifactId": "ART-2P-10",
+        "modelId": "MP-03",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              4200,
+              200,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              4600,
+              200,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              4358,
+              342,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        4386,
+        247.3333333333
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L1-20-0",
+          "S-L1-22-0"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 16
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-11",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-11",
+        "modelId": "MP-04",
+        "name": "铜错银犀形镇",
+        "category": "青铜器",
+        "weightKg": 8.9
+      },
+      "model": {
+        "modelId": "MP-04",
+        "name": "铜错银犀形镇",
+        "category": "青铜器",
+        "weightKg": 8.9,
+        "com": [
+          97,
+          103,
+          120
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              91,
+              309,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-11",
+        "artifactId": "ART-2P-11",
+        "modelId": "MP-04",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5000,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5200,
+              200,
+              1200
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5091,
+              509,
+              1200
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        5097,
+        303
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L2-24-0",
+          "S-L2-25-0"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 8.9
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-2P-12",
+      "scenario": "two_point",
+      "scenarioLabel": "只有两点着托",
+      "artifact": {
+        "artifactId": "ART-2P-12",
+        "modelId": "MP-05",
+        "name": "木雕金漆佛像",
+        "category": "木雕",
+        "weightKg": 14.6
+      },
+      "model": {
+        "modelId": "MP-05",
+        "name": "木雕金漆佛像",
+        "category": "木雕",
+        "weightKg": 14.6,
+        "com": [
+          404,
+          119.3333333333,
+          480
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              412,
+              358,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-2P-12",
+        "artifactId": "ART-2P-12",
+        "modelId": "MP-05",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              4600,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5400,
+              400,
+              3000
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5012,
+              758,
+              3000
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": [
+        5004,
+        519.3333333333001
+      ],
+      "expectation": {
+        "verdict": "two-point",
+        "decision": "rejected",
+        "contactSupportIds": [
+          "S-L4-22-1",
+          "S-L4-26-1"
+        ],
+        "contactCount": 2,
+        "reasonCode": "two-contacts"
+      },
+      "weighing": {
+        "scaleKg": 14.6
+      },
+      "note": ""
+    },
+    {
+      "caseId": "BASE-SP-01",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-01",
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6
+      },
+      "model": {
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6,
+        "com": [
+          200,
+          133.3333333333,
+          260
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-01",
+        "artifactId": "ART-SP-01",
+        "modelId": "MV-01",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1400,
+              400,
+              1650
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1800,
+              400,
+              1650
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1600,
+              800,
+              1650
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 18.6
+      },
+      "note": "足点位于 L1/L2? 实为 L2 台面与 L3 之间隔层 z=1650"
+    },
+    {
+      "caseId": "BASE-SP-02",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-02",
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2
+      },
+      "model": {
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          420
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-02",
+        "artifactId": "ART-SP-02",
+        "modelId": "MV-02",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1000,
+              200,
+              1650
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1600,
+              200,
+              1650
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1400,
+              600,
+              1650
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 24.2
+      },
+      "note": "足点 z=1650 悬在 L2(1200) 与 L3(2100) 隔层之间"
+    },
+    {
+      "caseId": "BASE-SP-03",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-03",
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8
+      },
+      "model": {
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8,
+        "com": [
+          133.3333333333,
+          133.3333333333,
+          300
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-03",
+        "artifactId": "ART-SP-03",
+        "modelId": "MV-03",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              2200,
+              400,
+              750
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              2600,
+              400,
+              750
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2200,
+              600,
+              750
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 15.8
+      },
+      "note": "足点 z=750 悬在 L1(300) 与 L2(1200) 隔层之间"
+    },
+    {
+      "caseId": "BASE-SP-04",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-04",
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7
+      },
+      "model": {
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7,
+        "com": [
+          66.6666666667,
+          66.6666666667,
+          180
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-04",
+        "artifactId": "ART-SP-04",
+        "modelId": "MV-04",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              3800,
+              600,
+              2550
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              4000,
+              600,
+              2550
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              3800,
+              800,
+              2550
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 9.7
+      },
+      "note": "足点 z=2550 悬在 L3(2100) 与 L4(3000) 隔层之间"
+    },
+    {
+      "caseId": "BASE-SP-05",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-05",
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6
+      },
+      "model": {
+        "modelId": "MV-01",
+        "name": "青花缠枝莲纹瓶",
+        "category": "瓷器",
+        "weightKg": 18.6,
+        "com": [
+          200,
+          133.3333333333,
+          260
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-05",
+        "artifactId": "ART-SP-05",
+        "modelId": "MV-01",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              3400,
+              400,
+              550
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              3800,
+              400,
+              550
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              3600,
+              800,
+              550
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 18.6
+      },
+      "note": "投影与一层网格对齐，整体抬高 250mm"
+    },
+    {
+      "caseId": "BASE-SP-06",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-06",
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2
+      },
+      "model": {
+        "modelId": "MV-02",
+        "name": "铜鎏金三足鼎",
+        "category": "青铜器",
+        "weightKg": 24.2,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          420
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              600,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-06",
+        "artifactId": "ART-SP-06",
+        "modelId": "MV-02",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              1800,
+              600,
+              1380
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              2400,
+              600,
+              1380
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              2200,
+              1000,
+              1380
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 24.2
+      },
+      "note": "投影与二层网格对齐，整体抬高 180mm"
+    },
+    {
+      "caseId": "BASE-SP-07",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-07",
+        "modelId": "MV-06",
+        "name": "珐琅彩碗（三足托）",
+        "category": "瓷器",
+        "weightKg": 7.4
+      },
+      "model": {
+        "modelId": "MV-06",
+        "name": "珐琅彩碗（三足托）",
+        "category": "瓷器",
+        "weightKg": 7.4,
+        "com": [
+          333.3333333333,
+          133.3333333333,
+          160
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              600,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-07",
+        "artifactId": "ART-SP-07",
+        "modelId": "MV-06",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              4600,
+              400,
+              2320
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5000,
+              400,
+              2320
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5200,
+              800,
+              2320
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 7.4
+      },
+      "note": "投影与三层网格对齐，整体抬高 220mm"
+    },
+    {
+      "caseId": "BASE-SP-08",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-08",
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5
+      },
+      "model": {
+        "modelId": "MV-05",
+        "name": "青铜甗",
+        "category": "青铜器",
+        "weightKg": 31.5,
+        "com": [
+          400,
+          133.3333333333,
+          520
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              800,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              400,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-08",
+        "artifactId": "ART-SP-08",
+        "modelId": "MV-05",
+        "shelfId": "SH-L4",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              600,
+              200,
+              3260
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              1400,
+              200,
+              3260
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              1000,
+              600,
+              3260
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "height-gap"
+      },
+      "weighing": {
+        "scaleKg": 31.5
+      },
+      "note": "投影与四层网格对齐，整体抬高 260mm"
+    },
+    {
+      "caseId": "BASE-SP-09",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-09",
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8
+      },
+      "model": {
+        "modelId": "MV-03",
+        "name": "粉彩人物瓷板（三足座）",
+        "category": "瓷器",
+        "weightKg": 15.8,
+        "com": [
+          133.3333333333,
+          133.3333333333,
+          300
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              400,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-09",
+        "artifactId": "ART-SP-09",
+        "modelId": "MV-03",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5300,
+              700,
+              1450
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5700,
+              700,
+              1450
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5500,
+              900,
+              1450
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "projection-trap"
+      },
+      "weighing": {
+        "scaleKg": 15.8
+      },
+      "note": "一足正对托架同投影双托点，z=1450 高于真点 250/悬点 190mm"
+    },
+    {
+      "caseId": "BASE-SP-10",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-10",
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7
+      },
+      "model": {
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7,
+        "com": [
+          66.6666666667,
+          66.6666666667,
+          180
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-10",
+        "artifactId": "ART-SP-10",
+        "modelId": "MV-04",
+        "shelfId": "SH-L2",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              5300,
+              700,
+              1300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              5500,
+              500,
+              1300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              5100,
+              500,
+              1300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "projection-trap"
+      },
+      "weighing": {
+        "scaleKg": 9.7
+      },
+      "note": "一足正对托架同投影双托点，z=1300 与两托点均错开 >40mm"
+    },
+    {
+      "caseId": "BASE-SP-11",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-11",
+        "modelId": "MV-09",
+        "name": "紫砂大壶（三足）",
+        "category": "陶器",
+        "weightKg": 6.8
+      },
+      "model": {
+        "modelId": "MV-09",
+        "name": "紫砂大壶（三足）",
+        "category": "陶器",
+        "weightKg": 6.8,
+        "com": [
+          200,
+          66.6666666667,
+          190
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              400,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              200,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-11",
+        "artifactId": "ART-SP-11",
+        "modelId": "MV-09",
+        "shelfId": "SH-L1",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              6360,
+              300,
+              300
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              6360,
+              700,
+              300
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              6300,
+              500,
+              300
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "empty-bay"
+      },
+      "weighing": {
+        "scaleKg": 6.8
+      },
+      "note": "位于展柜右端无托点空 bay，最近托位水平距离 >140mm"
+    },
+    {
+      "caseId": "BASE-SP-12",
+      "scenario": "suspended",
+      "scenarioLabel": "隔层悬空",
+      "artifact": {
+        "artifactId": "ART-SP-12",
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7
+      },
+      "model": {
+        "modelId": "MV-04",
+        "name": "青玉琮（带三足座）",
+        "category": "玉器",
+        "weightKg": 9.7,
+        "com": [
+          66.6666666667,
+          66.6666666667,
+          180
+        ],
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              200,
+              0,
+              0
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              0,
+              200,
+              0
+            ]
+          }
+        ]
+      },
+      "placement": {
+        "placementId": "PL-BASE-SP-12",
+        "artifactId": "ART-SP-12",
+        "modelId": "MV-04",
+        "shelfId": "SH-L3",
+        "feet": [
+          {
+            "footId": "F1",
+            "p": [
+              40,
+              300,
+              2100
+            ]
+          },
+          {
+            "footId": "F2",
+            "p": [
+              40,
+              700,
+              2100
+            ]
+          },
+          {
+            "footId": "F3",
+            "p": [
+              100,
+              500,
+              2100
+            ]
+          }
+        ],
+        "pose": null
+      },
+      "comCabinet": null,
+      "expectation": {
+        "verdict": "suspended",
+        "decision": "rejected",
+        "contactSupportIds": [],
+        "contactCount": 0,
+        "reasonCode": "empty-bay"
+      },
+      "weighing": {
+        "scaleKg": 9.7
+      },
+      "note": "位于展柜左端无托点空 bay，最近托位水平距离 >140mm"
+    }
+  ]
+}
